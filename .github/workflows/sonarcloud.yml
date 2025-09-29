@@ -53,7 +53,7 @@ jobs:
           dotnet tool install --global dotnet-sonarscanner --ignore-failed-sources
           echo "$env:USERPROFILE\.dotnet\tools" >> $env:GITHUB_PATH
           dotnet sonarscanner begin `
-            /k:"Sane4ka126_NetSdrClient2" `
+            /k:"Sane4ka126_NetSdrClient3" `
             /o:"sane4ka126" `
             /d:sonar.token="${{ secrets.SONAR_TOKEN }}" `
             /d:sonar.host.url="https://sonarcloud.io" `
